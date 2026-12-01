@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Rust &amp; Rockets</title>
+<style>
+  body { margin: 0; background: #f6f2ea; color: #2b2520; font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 1.9em; border-bottom: 3px solid #b3552c; padding-bottom: 12px; }
+  h2 { font-size: 1.25em; margin-top: 2em; color: #7a3a1d; }
+  .meta { color: #6b6257; font-size: 0.95em; }
+  code { background: #ece5d8; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+  li { margin-bottom: 0.5em; }
+  a { color: #b3552c; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy — Rust &amp; Rockets</h1>
+<p class="meta"><strong>App:</strong> Rust &amp; Rockets (<code>com.rustandrockets.game</code>)<br>
+<strong>Developer:</strong> Arf<br>
+<strong>Last updated:</strong> December 1, 2026</p>
+
+<h2>The short version</h2>
+<p>Rust &amp; Rockets collects no data. None. There are no accounts, no analytics,
+no crash reporting, no ads, no in-app purchases, and no third-party SDKs
+beyond the game engine itself. The game never talks to any server, including
+ours — we couldn't see your data even if we wanted to, because nothing is
+ever sent to us.</p>
+
+<h2>What the game does with data</h2>
+<ul>
+<li><strong>Nothing leaves your device or your local network.</strong> The game has no
+online services and never communicates with any server on the internet.</li>
+<li><strong>Local multiplayer only.</strong> In LAN play, phones on the same Wi-Fi network
+or hotspot exchange game data (positions, scores, and the display name you
+type on the menu) directly with each other. That data goes only to the
+other players' devices on your local network, is used only to run the
+match, and never reaches the developer or anyone else.</li>
+<li><strong>Settings stay on your phone.</strong> Preferences such as volume are stored
+only on your own device and are deleted when you uninstall the game.</li>
+</ul>
+
+<h2>Why the game asks for permissions</h2>
+<p>Android requires apps to declare permissions even for purely local
+networking. Rust &amp; Rockets uses:</p>
+<ul>
+<li><strong>Network state / Wi-Fi state</strong> (<code>ACCESS_NETWORK_STATE</code>,
+<code>ACCESS_WIFI_STATE</code>) — to detect the local network so LAN play works.</li>
+<li><strong>Internet</strong> (<code>INTERNET</code>) — Android's standard permission for opening
+network sockets of any kind, including the local-only ones this game uses.
+Despite the name, the game never connects to the internet.</li>
+<li><strong>Wi-Fi multicast</strong> (<code>CHANGE_WIFI_MULTICAST_STATE</code>) — lets your phone
+receive the local "who's hosting a game?" announcements from other phones.</li>
+</ul>
+<p>The game requests no location permissions and does not use the advertising
+ID.</p>
+
+<h2>Data retention and deletion</h2>
+<p>We never receive any user data, so we retain none and there is nothing for
+us to delete. The only data the game stores at all — your local settings —
+lives on your own device and is removed when you uninstall the game.</p>
+
+<h2>Children</h2>
+<p>The game is not directed at children. It collects no data from anyone,
+regardless of age.</p>
+
+<h2>Changes to this policy</h2>
+<p>If a future version of the game ever changes how it handles data, this
+policy will be updated here and the "Last updated" date will change. Since
+the game collects nothing, we expect updates to be rare.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: bayadpuri@gmail.com</p>
+</main>
+</body>
+</html>
