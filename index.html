@@ -21,19 +21,19 @@
 <p class="meta"><strong>App:</strong> Rust &amp; Rockets (<code>com.rustandrockets.game</code>)<br>
 <strong>Developer:</strong> Arf<br>
 <strong>Company:</strong> Jampoot<br>
-<strong>Last updated:</strong> December 3, 2026</p>
+<strong>Last updated:</strong> December 4, 2026</p>
 
 <h2>The short version</h2>
-<p>Rust &amp; Rockets collects no data. None. There are no accounts, no analytics,
-no crash reporting, no ads, no in-app purchases, and no third-party SDKs
-beyond the game engine itself. The game never talks to any server, including
-ours — we couldn't see your data even if we wanted to, because nothing is
-ever sent to us.</p>
+<p>Rust &amp; Rockets collects no data automatically. There are no accounts, no
+analytics, no automatic crash reporting, no ads, no in-app purchases, and no
+third-party SDKs beyond the game engine itself. The game never talks to any
+server, including ours. The only way anything reaches us is if you choose to
+send us a debug log yourself (see below).</p>
 
 <h2>What the game does with data</h2>
 <ul>
-<li><strong>Nothing leaves your device or your local network.</strong> The game has no
-online services and never communicates with any server on the internet.</li>
+<li><strong>Nothing leaves your device or your local network unless you send it.</strong>
+The game has no online services and never communicates with any server on the internet.</li>
 <li><strong>Local multiplayer only.</strong> In LAN play, phones on the same Wi-Fi network
 or hotspot exchange game data (positions, scores, and the display name you
 type on the menu) directly with each other. If you host a game, your
@@ -44,6 +44,18 @@ else.</li>
 <li><strong>Settings stay on your phone.</strong> Preferences such as volume, and the
 display name you last played under, are stored only on your own device
 and are deleted when you uninstall the game.</li>
+<li><strong>Debug log.</strong> To help fix bugs, the game keeps a small log on your phone
+(at most 200 KB; the oldest entries are overwritten). It records the game
+and Android versions, your phone's model, when the game started, match
+events (hosting, joining, leaving, rounds and results), players' display
+names, and the game's own error messages. For LAN games it keeps only the
+last part of each local network address, never the full address. It does
+not record your location, your controls or movements, or any account or
+advertising ID. The log stays on your phone, and the game never sends it
+anywhere on its own. If you tap <strong>SEND DEBUG LOG</strong> in OPTIONS, your phone's
+share menu opens. You choose whether to send the log, with which app, and
+to whom (for example, by email to us). The log is deleted when you
+uninstall the game.</li>
 </ul>
 
 <h2>Why the game asks for permissions</h2>
@@ -62,19 +74,24 @@ receive the local "who's hosting a game?" announcements from other phones.</li>
 ID.</p>
 
 <h2>Data retention and deletion</h2>
-<p>We never receive any user data, so we retain none and there is nothing for
-us to delete. The only data the game stores at all — your local settings,
-including your display name — lives on your own device and is removed when
-you uninstall the game.</p>
+<p>The game sends us nothing on its own, so normally we hold no data about you.
+If you email us a debug log, we receive that email and the log in it,
+including your email address, anything else you write in the email, and the
+display names in the log. We use them only to look into the problem you
+reported. We don't share them with anyone, and we delete them once the
+problem is fixed, or within 90 days, whichever comes first. To have them
+deleted sooner, email us at the address below. Everything else the game
+stores (your settings, display name and the debug log) stays on your own
+device and is removed when you uninstall the game.</p>
 
 <h2>Children</h2>
-<p>The game is not directed at children. It collects no data from anyone,
+<p>The game is not directed at children. It collects no data automatically from anyone,
 regardless of age.</p>
 
 <h2>Changes to this policy</h2>
 <p>If a future version of the game ever changes how it handles data, this
 policy will be updated here and the "Last updated" date will change. Since
-the game collects nothing, we expect updates to be rare.</p>
+the game collects nothing automatically, we expect updates to be rare.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: bayadpuri@gmail.com</p>
