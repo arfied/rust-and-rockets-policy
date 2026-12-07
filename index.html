@@ -21,7 +21,7 @@
 <p class="meta"><strong>App:</strong> Rust &amp; Rockets (<code>com.rustandrockets.game</code>)<br>
 <strong>Developer:</strong> Arf<br>
 <strong>Company:</strong> Jampoot<br>
-<strong>Last updated:</strong> December 4, 2026</p>
+<strong>Last updated:</strong> December 7, 2026</p>
 
 <h2>The short version</h2>
 <p>Rust &amp; Rockets collects no data automatically. There are no accounts, no
@@ -35,12 +35,12 @@ send us a debug log yourself (see below).</p>
 <li><strong>Nothing leaves your device or your local network unless you send it.</strong>
 The game has no online services and never communicates with any server on the internet.</li>
 <li><strong>Local multiplayer only.</strong> In LAN play, phones on the same Wi-Fi network
-or hotspot exchange game data (positions, scores, and the display name you
-type on the menu) directly with each other. If you host a game, your
-display name is also shown to other phones on the same network that are
-looking for a game to join. That data stays on your local network, is
-used only to run the match, and never reaches the developer or anyone
-else.</li>
+or hotspot exchange game data (positions, scores, and your display name)
+directly with each other. The game suggests a random display name, which
+you can change on the menu. If you host a game, your display name is also
+shown to other phones on the same network that are looking for a game to
+join. That data stays on your local network, is used only to run the
+match, and never reaches the developer or anyone else.</li>
 <li><strong>Settings stay on your phone.</strong> Preferences such as volume, and the
 display name you last played under, are stored only on your own device
 and are deleted when you uninstall the game.</li>
@@ -52,9 +52,10 @@ names, and the game's own error messages. For LAN games it keeps only the
 last part of each local network address, never the full address. It does
 not record your location, your controls or movements, or any account or
 advertising ID. The log stays on your phone, and the game never sends it
-anywhere on its own. If you tap <strong>SEND DEBUG LOG</strong> in OPTIONS, your phone's
-share menu opens. You choose whether to send the log, with which app, and
-to whom (for example, by email to us). The log is deleted when you
+anywhere on its own. If the game closed unexpectedly the last time you
+played, a <strong>SEND DEBUG LOG</strong> button appears in OPTIONS. If you tap it,
+your phone's share menu opens. You choose whether to send the log, with
+which app, and to whom (for example, by email to us). The log is deleted when you
 uninstall the game.</li>
 </ul>
 
@@ -69,6 +70,8 @@ network sockets of any kind, including the local-only ones this game uses.
 Despite the name, the game never connects to the internet.</li>
 <li><strong>Wi-Fi multicast</strong> (<code>CHANGE_WIFI_MULTICAST_STATE</code>) — lets your phone
 receive the local "who's hosting a game?" announcements from other phones.</li>
+<li><strong>Vibration</strong> (<code>VIBRATE</code>) — makes your phone buzz when your car is hit.
+You can turn this off in OPTIONS.</li>
 </ul>
 <p>The game requests no location permissions and does not use the advertising
 ID.</p>
